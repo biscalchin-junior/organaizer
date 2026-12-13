@@ -1,0 +1,6 @@
+# Quebra de linha fixa: LF no repositório e na pasta de trabalho, para o diff não acusar
+# mudança falsa quando o Windows troca LF por CRLF. Scripts do Windows ficam em CRLF.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
