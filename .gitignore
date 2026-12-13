@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+
+# --- padrão de projeto do framework (templates/projeto-novo) ---
+/.local/
+!.env.example
+*.sqlite
+*.dump
+.claude/settings.local.json
+scratch/

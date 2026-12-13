@@ -1,0 +1,15 @@
+[project]
+name = "backup-de-fotos"
+version = "0.1.0"
+description = "Extração, organização e identificação de fotos e vídeos duplicados (Windows)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["PySide6-Essentials>=6.10,<7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
