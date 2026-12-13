@@ -1,7 +1,7 @@
 # Backup de Fotos: memória do projeto para agentes
 
 Vale para qualquer agente (Claude Code, Codex, Antigravity...). O `CLAUDE.md` traz o fluxo combinado
-com o usuário e vale igual para você: leia os dois. O que mudou e quando: `git log` (quando houver git) e
+com o usuário e vale igual para você: leia os dois. O que mudou e quando: `git log` e
 `docs/historico-de-mudancas.md`.
 
 > **Precedência:** pedido expresso do usuário na sessão (sem violar sistema, plataforma e configuração do host)
@@ -20,7 +20,8 @@ com o usuário e vale igual para você: leia os dois. O que mudou e quando: `git
 - **Stack:** Python 3.12 ou mais novo, PySide6-Essentials, pytest. Sem banco de dados e sem servidor.
 - **Onde roda:** no computador do usuário, sem internet. Aberto por `iniciar.bat`. Não há publicação nem
   instalador.
-- **Branches:** ainda não existe (a pasta não é um repositório git).
+- **Repositório:** `https://github.com/biscalchin-junior/organaizer` (público), remoto `origin`.
+- **Branches:** `main` (única por enquanto).
 - **Decisões que não se revertem** (pedido do usuário na criação do projeto):
   - Programa escrito do zero: nada de código, módulos ou arquitetura do projeto antigo
     (`biscalchin-junior/backup-de-fotos`), que serve no máximo para entender requisitos.
@@ -114,7 +115,7 @@ Outra sessão ou agente pode estar mexendo no mesmo projeto. O registro fica for
 
 **Todo encerramento** deixa a nota, neste formato fixo. Item concluído: no corpo da mensagem do commit, com
 "nada neste item" e o próximo da fila em "O que falta". Bloco que **não terminou**: também no bloco "Em
-andamento" do topo de `docs/PENDENCIAS.md`. Enquanto não houver git, a nota fica sempre no `docs/PENDENCIAS.md`.
+andamento" do topo de `docs/PENDENCIAS.md`.
 
 - **Onde parou:** o último estado verificado (commit, tela, teste).
 - **O que falta:** passos concretos, na ordem.
